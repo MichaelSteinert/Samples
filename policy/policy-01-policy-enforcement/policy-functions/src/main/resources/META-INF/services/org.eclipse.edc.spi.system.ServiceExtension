@@ -1,1 +1,3 @@
 org.eclipse.edc.sample.extension.policy.PolicyFunctionsExtension
+org.eclipse.edc.sample.extension.policy.SeedVaultExtension
+org.eclipse.edc.sample.extension.policy.CustomProxyDataPlaneExtension

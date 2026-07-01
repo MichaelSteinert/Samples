@@ -8,6 +8,9 @@
     "contenttype": "application/json"
   },
   "dataAddress": {
-    "type": "test"
+    "type": "HttpData",
+    "name": "Test asset",
+    "baseUrl": "https://jsonplaceholder.typicode.com/users",
+    "proxyPath": "true"
   }
 }
